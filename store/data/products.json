@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "brand": "NOOR",
+    "brandAr": "نور",
+    "tagline": "كاترينج · بوكسات · حلويات",
+    "currency": "ج.م",
+    "showPrices": true,
+    "placeholderMode": true,
+    "placeholderNotice": "نسخة معاينة — المنتجات والأسعار والصور مبدئية",
+    "phone": "012133396112",
+    "whatsapp": "2012133396112",
+    "instapay": "noor@instapay",
+    "vodafoneCash": "012133396112",
+    "transferPlaceholder": true,
+    "hours": "يومياً من ٩ ص إلى ١١ م",
+    "areas": [
+      "مدينة نصر",
+      "المعادي",
+      "مصر الجديدة",
+      "التجمع الخامس",
+      "الشيخ زايد",
+      "٦ أكتوبر",
+      "المهندسين",
+      "الدقي",
+      "وسط البلد",
+      "حلوان"
+    ],
+    "slots": [
+      "في أقرب وقت",
+      "١٢ ظهراً – ٣ عصراً",
+      "٣ – ٦ مساءً",
+      "٦ – ٩ مساءً"
+    ]
+  },
+  "categories": [
+    {
+      "id": "catering",
+      "title": "كاترينج",
+      "sub": "فينجر فود وأورينتال",
+      "desc": "صواني وبوفيهات للمناسبات والعزومات، تحضير يومي وتقديم جاهز.",
+      "image": "assets/img/catering.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "frozen",
+      "title": "تفريزات",
+      "sub": "جاهز للفريزر",
+      "desc": "أكل بيتي متفرز ومغلف — يتحفظ ويستوى في دقايق.",
+      "image": "assets/img/frozen.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "boxes",
+      "title": "بوكسات",
+      "sub": "فطار ومناسبات",
+      "desc": "بوكسات فطار فردية وعائلية، وبوكسات مناسبات بالقطعة.",
+      "image": "assets/img/boxes.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "saleson",
+      "title": "ساليزونات",
+      "sub": "تقطيع بالكيلو",
+      "desc": "رومي، بسطرمة، لانشون وتشكيلات — تتقطع في الطلب.",
+      "image": "assets/img/saleson.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "dessert",
+      "title": "ديسيرت",
+      "sub": "حلويات وصواني",
+      "desc": "تشيز كيك، بسبوسة، أم علي وتارت — صواني كاملة أو بالقطعة.",
+      "image": "assets/img/dessert.jpg",
+      "placeholder": true
+    }
+  ],
+  "products": [
+    {
+      "id": "c1",
+      "cat": "catering",
+      "name": "فينجر فود بوكس",
+      "desc": "٢٠ قطعة مشكلة: كفتة، فراخ، سمبوسك، ورق عنب وديبس.",
+      "weight": "٢٠ قطعة",
+      "serves": "٦–٨ أفراد",
+      "price": 650,
+      "image": "assets/img/p/c1.jpg",
+      "badge": "الأكثر طلباً",
+      "placeholder": true
+    },
+    {
+      "id": "c2",
+      "cat": "catering",
+      "name": "صينية أورينتال مشكل",
+      "desc": "٥ أطباق: محشي، بامية، كفتة، رز بالشعرية وسلطة.",
+      "weight": "صينية وسط",
+      "serves": "١٠–١٢ فرد",
+      "price": 1450,
+      "image": "assets/img/p/c2.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "c3",
+      "cat": "catering",
+      "name": "فراخ مشوية بالتوابل",
+      "desc": "فراخ بلدي متبلة ومشوية على الفحم مع صوص ثوم.",
+      "weight": "١٠ قطع",
+      "serves": "٥–٦ أفراد",
+      "price": 480,
+      "image": "assets/img/p/c3.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "c4",
+      "cat": "catering",
+      "name": "كبسة لحم",
+      "desc": "رز بسمتي بالبهارات مع لحم ضاني طري ومكسرات.",
+      "weight": "صينية وسط",
+      "serves": "٨ أفراد",
+      "price": 890,
+      "image": "assets/img/p/c4.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "c5",
+      "cat": "catering",
+      "name": "محشي ورق عنب وكوسة",
+      "desc": "محشي بيتي بالخلطة المصرية، متسوي على البخار.",
+      "weight": "١ كجم",
+      "serves": "٤–٥ أفراد",
+      "price": 320,
+      "image": "assets/img/p/c5.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "f1",
+      "cat": "frozen",
+      "name": "كفتة مجمدة",
+      "desc": "لحمة بلدي مفرومة ومتبلة، مغلفة ومجهزة للفريزر.",
+      "weight": "١ كجم",
+      "serves": "٤ أفراد",
+      "price": 280,
+      "image": "assets/img/p/f1.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "f2",
+      "cat": "frozen",
+      "name": "ملوخية مجمدة",
+      "desc": "ملوخية مقطعة ناعم بطريقة البيت، جاهزة على النار.",
+      "weight": "١ كجم",
+      "serves": "٣–٤ أفراد",
+      "price": 120,
+      "image": "assets/img/p/f2.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "f3",
+      "cat": "frozen",
+      "name": "سمبوسك جبن",
+      "desc": "٢٠ قطعة محشية جبنة مشكلة، تتقلي أو تتحمر في الفرن.",
+      "weight": "٥٠٠ جم",
+      "serves": "٤ أفراد",
+      "price": 95,
+      "image": "assets/img/p/f3.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "f4",
+      "cat": "frozen",
+      "name": "ورق عنب مجمد",
+      "desc": "محشي ورق عنب ملفوف بالإيد، مجمد وجاهز للتسوية.",
+      "weight": "١ كجم",
+      "serves": "٤ أفراد",
+      "price": 240,
+      "image": "assets/img/p/f4.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "f5",
+      "cat": "frozen",
+      "name": "بامية مجمدة",
+      "desc": "بامية صغيرة منظفة ومقطعة، جاهزة للطبيخ.",
+      "weight": "١ كجم",
+      "serves": "٤ أفراد",
+      "price": 110,
+      "image": "assets/img/p/f5.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "b1",
+      "cat": "boxes",
+      "name": "بوكس فطار نور",
+      "desc": "فول، طعمية، جبنة، بيض، عيش بلدي وسلطة — بوكس فردي.",
+      "weight": "بوكس فردي",
+      "serves": "فرد واحد",
+      "price": 95,
+      "image": "assets/img/p/b1.jpg",
+      "badge": "الأكثر طلباً",
+      "placeholder": true
+    },
+    {
+      "id": "b2",
+      "cat": "boxes",
+      "name": "بوكس فطار عائلي",
+      "desc": "٤ أفراد: فول، طعمية، جبن مشكل، بيض، عيش وسلطات.",
+      "weight": "بوكس عائلي",
+      "serves": "٤ أفراد",
+      "price": 340,
+      "image": "assets/img/p/b2.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "b3",
+      "cat": "boxes",
+      "name": "بوكس مناسبات حادق",
+      "desc": "٢٥ قطعة مشكلة من الفينجر فود، للتقديم البارد أو الساخن.",
+      "weight": "٢٥ قطعة",
+      "serves": "١٠–١٢ فرد",
+      "price": 520,
+      "image": "assets/img/p/b3.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "b4",
+      "cat": "boxes",
+      "name": "بوكس مناسبات حلو",
+      "desc": "٢٥ قطعة من الحلويات الشرقية والغربية في بوكس تقديم.",
+      "weight": "٢٥ قطعة",
+      "serves": "١٠–١٢ فرد",
+      "price": 480,
+      "image": "assets/img/p/b4.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "b5",
+      "cat": "boxes",
+      "name": "بوكس ساندوتشات مشكل",
+      "desc": "١٢ ساندوتش مشكل في بوكس مغلف للتوزيع.",
+      "weight": "١٢ ساندوتش",
+      "serves": "٦ أفراد",
+      "price": 380,
+      "image": "assets/img/p/b5.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "s1",
+      "cat": "saleson",
+      "name": "رومي مدخن",
+      "desc": "رومي مدخن يتقطع في الطلب حسب السماكة اللي تحبها.",
+      "weight": "١ كجم",
+      "serves": "تقطيع",
+      "price": 650,
+      "image": "assets/img/p/s1.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "s2",
+      "cat": "saleson",
+      "name": "لانشون فراخ",
+      "desc": "لانشون فراخ طري، مناسب للساندوتشات والفطار.",
+      "weight": "١ كجم",
+      "serves": "تقطيع",
+      "price": 260,
+      "image": "assets/img/p/s2.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "s3",
+      "cat": "saleson",
+      "name": "بسطرمة",
+      "desc": "بسطرمة بالحلبة والبهارات، تقطيع رفيع.",
+      "weight": "١ كجم",
+      "serves": "تقطيع",
+      "price": 780,
+      "image": "assets/img/p/s3.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "s4",
+      "cat": "saleson",
+      "name": "تشكيلة ساليزونات",
+      "desc": "١ كجم مشكل: رومي، لانشون، بسطرمة وسجق.",
+      "weight": "١ كجم",
+      "serves": "٦–٨ أفراد",
+      "price": 450,
+      "image": "assets/img/p/s4.jpg",
+      "badge": "الأكثر طلباً",
+      "placeholder": true
+    },
+    {
+      "id": "d1",
+      "cat": "dessert",
+      "name": "تشيز كيك لوتس",
+      "desc": "تشيز كيك كريمي بصوص لوتس، صينية ٨ قطع.",
+      "weight": "٨ قطع",
+      "serves": "٨ أفراد",
+      "price": 420,
+      "image": "assets/img/p/d1.jpg",
+      "badge": "الأكثر طلباً",
+      "placeholder": true
+    },
+    {
+      "id": "d2",
+      "cat": "dessert",
+      "name": "بسبوسة بالقشطة",
+      "desc": "بسبوسة طرية بالقشطة والسمنة، صينية ١٢ قطعة.",
+      "weight": "١٢ قطعة",
+      "serves": "١٢ فرد",
+      "price": 260,
+      "image": "assets/img/p/d2.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "d3",
+      "cat": "dessert",
+      "name": "أم علي",
+      "desc": "أم علي بالمكسرات والقشطة، تتسوى في الطلب.",
+      "weight": "صينية وسط",
+      "serves": "٦ أفراد",
+      "price": 280,
+      "image": "assets/img/p/d3.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "d4",
+      "cat": "dessert",
+      "name": "كيك شوكولاتة",
+      "desc": "كيك شوكولاتة غني بطبقة جاناش، ١ كجم.",
+      "weight": "١ كجم",
+      "serves": "١٠ أفراد",
+      "price": 380,
+      "image": "assets/img/p/d4.jpg",
+      "placeholder": true
+    },
+    {
+      "id": "d5",
+      "cat": "dessert",
+      "name": "تارت فواكه",
+      "desc": "تارت بقاعدة بسكويت وكريمة وفواكه موسمية، ٨ قطع.",
+      "weight": "٨ قطع",
+      "serves": "٨ أفراد",
+      "price": 460,
+      "image": "assets/img/p/d5.jpg",
+      "placeholder": true
+    }
+  ]
+}
