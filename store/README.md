@@ -1,34 +1,46 @@
-# NOOR storefront (preview)
+# NOOR — المتجر (نسخة المعاينة)
 
-Static, single-page-per-view storefront. No build step, no framework, no backend.
+متجر ثابت (static) عربي RTL، mobile-first، من غير build ولا framework.
+الاتجاه التصميمي: داكن / تطبيق — أسود #0D0F09 وذهبي #C9A25A، عناوين بخط Noto Kufi Arabic،
+ونصوص وأسماء وأسعار بخط IBM Plex Sans Arabic.
 
-```
-index.html        home
-category.html     ?cat=<category id>
-product.html      ?id=<product id>
-cart.html         cart (localStorage: noor_cart_v1)
-checkout.html     delivery form + payment choice -> WhatsApp order message
-data/products.json  ALL content: brand, contact, payment handles, categories, products
-assets/           css, js, images
-```
+## الصفحات
+| صفحة | الملف |
+|---|---|
+| الرئيسية | index.html |
+| قسم | category.html?cat=catering |
+| صنف | product.html?id=c1 |
+| السلة | cart.html |
+| إتمام الطلب | checkout.html |
+| الطلب جاهز للإرسال | order.html |
 
-## Editing content
+## البيانات
+كل حاجة في `data/products.json`:
 
-Everything the shop shows comes from `data/products.json`:
+- `meta.showPrices` — `true` تظهر الأسعار، `false` تتخفي وتظهر «السعر على واتساب».
+- `meta.placeholderMode` + `meta.placeholderNotice` — التنبيه اللي تحت في الفوتر.
+- `meta.phone` / `meta.whatsapp` — رقم المتجر (012133396112 / 2012133396112).
+- `meta.instapay` / `meta.vodafoneCash` — بيانات التحويل. **مبدئية** لحد ما تتأكد.
+- `meta.transferPlaceholder` — `true` تظهر ملاحظة «بيانات التحويل مبدئية».
+- `meta.areas` / `meta.slots` — مناطق التوصيل ومواعيده في فورم الطلب.
+- `categories` — الخمس أقسام (id / title / sub / desc).
+- `products` — `id, cat, name, desc, weight, serves, price, image, badge, placeholder`.
+  - `placeholder: true` معناها الصور مبدئية: الكارت بيتعرض بالكتابة، وصفحة الصنف بتتعرض
+    ببلوك تايبوغرافي بدل الصورة.
+  - لما تحط صورة حقيقية: `placeholder: false` و `image: "assets/img/....jpg"` —
+    صفحة الصنف بتعرضها في إطار ثابت (4:3، أقصى ارتفاع 320px، `object-fit: cover`)
+    فمقاسات الصور المختلفة مش بتكسر التصميم.
 
-- `meta.showPrices` — `true` shows prices, `false` hides them everywhere (a dashboard can flip this).
-- `meta.placeholderMode` — keeps the "preview" notice on top of every page.
-- `meta.whatsapp` — order destination, international format without `+` (2012133396112).
-- `meta.instapay`, `meta.vodafoneCash` — transfer targets shown on checkout.
-- `meta.areas`, `meta.slots` — delivery area suggestions and time slots.
-- `categories[]` — id, title, sub, desc, image.
-- `products[]` — id, cat, name, desc, weight, serves, price, image, badge (optional).
+## الطلب
+السلة في `localStorage` (`noor_cart_v1`). الإتمام بيتحقق من البيانات، بيحفظ الطلب في
+`noor_last_order`، وبعدين صفحة `order.html` بتفتح واتساب برسالة جاهزة على رقم المتجر
+فيها الأصناف والكميات والإجمالي وبيانات التوصيل والدفع.
+الدفع: كاش عند الاستلام، أو تحويل إنستاباي / فودافون كاش (بيانات التحويل بتظهر على الشاشة).
 
-Replace `image` paths with real photos (square, ~1200x1200, JPG) and set `"placeholder": false`
-so the "صورة مبدئية" tag disappears. Prices are placeholders and must be replaced before publishing.
+## الأرقام
+الواجهة كلها بأرقام عربية-هندية (٠١٢٣…). رقم الموبايل في الفوتر ورسالة الواتساب بأرقام
+لاتينية عشان تتنقر وتتقرأ عادي.
 
-## Deploy
-
-Copy this folder to the `noorbites.github.io` repo under `/store` and push. GitHub Pages serves it at
-`https://noorbites.github.io/store/`. Remove the `robots noindex` meta tag from the five HTML files when
-the site goes public.
+## ملاحظات
+- الصفحات عليها `noindex` لحد ما الموقع يبقى حقيقي.
+- الصفحة القديمة في جذر الريبو (index.html) متلمستش.
